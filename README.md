@@ -86,5 +86,4 @@ Do not state that cleanup is complete until it has actually been verified in AWS
 ## 9. Screenshot checklist
 See [`screenshots/README.md`](screenshots/README.md).
 
-## 10. Security
-Never commit `.pem` files, private keys, passwords, AWS access keys, session tokens, or unredacted account identifiers. Review screenshots before publishing; redact account IDs and public IPs if they are not needed for assessment.
+
