@@ -1,0 +1,14 @@
+# Credentials and private keys
+*.pem
+*.key
+*.ppk
+.env
+.env.*
+.aws/
+credentials
+config
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
